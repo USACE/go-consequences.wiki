@@ -1,0 +1,1 @@
+The direct economic losses to structures are provided through a few packages and can be computed via the national structure inventory.
