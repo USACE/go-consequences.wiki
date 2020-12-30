@@ -1,0 +1,1 @@
+The go-consequences repository is intended to provide computational solutions for consequences calculations used to support natural resources analysis. The project is intended to be scalable to a national scale leveraging cloud computing.
