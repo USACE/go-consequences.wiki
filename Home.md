@@ -21,7 +21,7 @@ There are three other important elements in the library that facilitate the inte
 * consequences.ResultsWriter
 * hazards.HazardProvider
 
-# conseuqences.StreamProvider
+# consequences.StreamProvider
 A stream provider is an interface that provides a way to iterate over a consequences.StreamProcessor func by consequence.Receptor. The StreamProvider provides a way to iterate over consequence.Receptors ByFips code or ByBBox. This allows for a query by standard FIPS code (state, county, census tract, census block, etc.) or by a rectangular query. For each receptor provided by the StreamProvider, the StreamProcessor func is called to execute. This allows the injection of the computational process on the atomic element of a consequences.Receptor.
 
 # consequences.ResultsWriter
