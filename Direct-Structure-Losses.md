@@ -1,5 +1,7 @@
 The direct economic losses to structures are provided through a few packages and can be computed via the national structure inventory or alternatively provided sources. The direct economic losses are based on a computation of damage through the assigned damage functions for an occupancy type. Each structure is assigned an occupancy type with a family of damage relationships that are grouped by hazard type. For instance an occupancy type may have a damage function for depth, depth and velocity, wave height salinity and depth or other hazard types.
 
+The base computation is stored in the structures.structure.go file here: https://github.com/USACE/go-consequences/blob/bfd96e442b2c361eab983444322e0d62ca105fb3/structures/structure.go#L80
+
 The computation first checks if the depth parameter is available on the hazard type because all damage functions are ultimately based on a depth percent damage currently. If depth is present, the foundation height of the structure is subtracted from the depth to create depth above finished floor elevation. The proper damage function is queried from the damage function family for contents and structures, the resulting damage percentage value is converted from a percent to a decimal by dividing by 100 and then is applied to structure and content values accordingly.
 
 The current result is provided with the following output fields:
