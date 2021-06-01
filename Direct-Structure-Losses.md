@@ -4,6 +4,7 @@ The computation first checks if the depth parameter is available on the hazard t
 
 The current result is provided with the following output fields:
 parameter name | type | description
+--- | --- | ---
 "fd_id" | string | unique structure identifier
 "x" | float64 | x coordinate
 "y" | float64 | y coordinate
