@@ -38,6 +38,7 @@ The required fields are:
 * "val_struct" (64 bit float/Real) the structure value in dollars
 * "val_cont" (64 bit float/Real) the content value in dollars
 * "found_ht" (64 bit float/Real) the height of the foundation above ground elevation.
+* "found_type" (string) the foundation type. (PIER, PILE, UNATTACHED, BASEMENT, SLAB)
 
 Occupancy Types:
 * "AGR1"
