@@ -15,7 +15,7 @@ A DamageFunctionStochastic stores:
 * A damage driving parameter
 * An UncertaintyPairedData
 
-The source describes where the damage function comes from, (e.g. the USACE Economic Guidance Memorandum for Single Family Residential structures, or the FEMA coastal PFRA curves). The damage driving parameter signals the type representation on the x axis of the uncertainty paired data function, the y value is always a continuous distribution of percent damage.
+The source describes where the damage function comes from, (e.g. the USACE Economic Guidance Memorandum for Single Family Residential structures, or the FEMA coastal PFRA curves). The damage driving parameter signals the type representation on the x axis of the uncertainty paired data function, the y value is always a continuous distribution of percent damage. An example DamageFunctionStochastic is serialized below in JSON format.
 
 ```
 {
