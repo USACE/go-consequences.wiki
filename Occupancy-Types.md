@@ -17,3 +17,83 @@ A DamageFunctionStochastic stores:
 
 The source describes where the damage function comes from, (e.g. the USACE Economic Guidance Memorandum for Single Family Residential structures, or the FEMA coastal PFRA curves). The damage driving parameter signals the type representation on the x axis of the uncertainty paired data function, the y value is always a continuous distribution of percent damage.
 
+```
+{
+	"source": "NACCS Coastal Erosion Contents Curve bhrercn",
+	"damagedriver": "erosion",
+	"damagefunction": {
+		"xvalues": [10, 20, 30, 40, 50, 60, 70, 80, 90, 100],
+		"ydistributions": [{
+			"type": "TriangularDistribution",
+			"parameters": {
+				"min": 0,
+				"mostlikely": 0,
+				"max": 0.5
+			}
+		}, {
+			"type": "TriangularDistribution",
+			"parameters": {
+				"min": 0.5,
+				"mostlikely": 1,
+				"max": 2.25
+			}
+		}, {
+			"type": "TriangularDistribution",
+			"parameters": {
+				"min": 0.5,
+				"mostlikely": 1.75,
+				"max": 4.5
+			}
+		}, {
+			"type": "TriangularDistribution",
+			"parameters": {
+				"min": 0.5,
+				"mostlikely": 4.7,
+				"max": 5.5
+			}
+		}, {
+			"type": "TriangularDistribution",
+			"parameters": {
+				"min": 0.75,
+				"mostlikely": 4.8,
+				"max": 6.5
+			}
+		}, {
+			"type": "TriangularDistribution",
+			"parameters": {
+				"min": 0.75,
+				"mostlikely": 5,
+				"max": 8
+			}
+		}, {
+			"type": "TriangularDistribution",
+			"parameters": {
+				"min": 0.75,
+				"mostlikely": 7.25,
+				"max": 9
+			}
+		}, {
+			"type": "TriangularDistribution",
+			"parameters": {
+				"min": 1,
+				"mostlikely": 7.85,
+				"max": 10
+			}
+		}, {
+			"type": "TriangularDistribution",
+			"parameters": {
+				"min": 2,
+				"mostlikely": 8,
+				"max": 11
+			}
+		}, {
+			"type": "TriangularDistribution",
+			"parameters": {
+				"min": 3.5,
+				"mostlikely": 8,
+				"max": 11
+			}
+		}]
+	}
+}
+```
