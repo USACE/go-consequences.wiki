@@ -32,3 +32,18 @@ A HazardProvier provides a hazard for a geographic location (x,y) and produces a
 
 # consequences.Compute
 The consequences compute brings the StreamProvider, ResultsWriter, and HazardProvider together to create a simulation. The stream provider iterates over the inventory and provides the location for each receptor to the hazard provider to retrieve a hazard. The receptor and the hazard are combined with the receptor's compute method to create a consequences.Result that is then written with the Results writer. These elements can be combined independent of the consequences.Compute methods like StreamAbstract, if the use case requires more customization.
+
+# Example Code
+Thanks to Patrick Kane for bringing this pseudo code example together:
+
+```
+//define hazard
+myEventHazard, _ := hazardprovider.Init(“GeoTiff filepath”)
+//define structure inventory
+shpStuctureProvider, _ := structureprovider.InitSHP("Path to point shapefile that meets schema specifications")
+//define result writer
+myEventResults, _ := resultswriters.InitGpkResultsWriter("output file path", "event_results")
+//run the compute
+compute.StreamAbstract(myEventHazard, shpStructureProvider, myEventResults)
+```
+Obviously, ignoring the errors is bad form, but it simplifies the example to illustrate the structure of a valid event based compute.
