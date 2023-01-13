@@ -25,7 +25,7 @@ IMPORTANT NOTE: All operations below are now in Visual Studio Code
 
 Step 6: Install the Remote Development extension
 * Click the Extensions tab on the left of VS code and search for "Remote Development."
-* Install the package shown in the Figure below:
+* Install the package
  
 Step 7: Open a remote window
 * Open a remote window using the "greater and lesser" arrow on the bottom left of the screen as shown in Figure below:
@@ -33,12 +33,13 @@ Step 7: Open a remote window
 * Navigate to the directory where the go-consequence master file is unzipped from Step 3. 
 * There will be a prompt to install the Go language support and all tools. Install the tools
 * You will see the directory opened on the explorer panel in VS code application.
+
 Step 8: Setting up the script for estimating Direct Loss
 * Drop your grid in the sub-directory called data
 * The grid is the resultant depth raster from the HEC-RAS analysis
 * Depth raster should be projected to WGS 84 or EPSG 4326. A state plane projection will not work since National Structure Inventory (NSI) data is in EPSG 4326.
 * Go to the compute subdirectory and open the simulation_test.go file from the explorer panel. 
-* Change line 38 to represent your depth grid file relative path (see image below)
+* Change line 38 to represent your depth grid file relative path
 * The path should be the remote container path (NOT your computer desktop path)
  
  
