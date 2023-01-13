@@ -58,8 +58,6 @@ Step 11: Simulation of Indirect Loss
 * Use the function in line 47, "Test_StreamAbstract_FIPS_ECAM"
 * Change the file path in line 49 to the depth grid as in Step 8
 * Use the correct FIPS code in line 53 (highlighted in yello
-![Capture](https://user-images.githubusercontent.com/114755781/212412805-30629738-649f-4916-a267-7844e364b6d4.JPG)
-w below)
 * StreamAbstractByFIPS_WithECAM("48201", dfr, nsp, w)
 * The reading results are similar to Direct Loss as in Steps 9 and 10. 
 
