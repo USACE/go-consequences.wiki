@@ -42,7 +42,6 @@ Step 8: Setting up the script for estimating Direct Loss
 * Change line 38 to represent your depth grid file relative path
 * The path should be the remote container path (NOT your computer desktop path)
  
- 
 Step 9: Running the code and output results
 * Run the script using the Run button
 * The following dialog will be shown in the terminal if the program runs correctly.
