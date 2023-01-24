@@ -9,7 +9,7 @@ Step 2: Download and Install Visual Studio Code
 [Visual Studio Code](https://code.visualstudio.com/download)
 
 Step 3: Download the Go-Consequence code from GitHub
-* Download the zip file of the Go-Consequence code from GitHub from this link. 
+* Download the zip file of the go-consequences repository from GitHub from this link. 
 [Go-Consequence Package](https://github.com/USACE/go-consequences)
 * Save in the directory and unzip
 
