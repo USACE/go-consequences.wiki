@@ -29,6 +29,8 @@ Step 5: Open Visual Studio Code and Install Essentials
 Step 6: Install the Remote Development extension
 * Click the Extensions tab on the left of VS code and search for "Remote Development."
 * Install the package
+
+![Remote Development Package Installation](https://github.com/USACE/go-consequences/blob/wikiimages/images/step6.png)
  
 Step 7: Open a remote window
 * Open a remote window using the "greater and lesser" arrow on the bottom left of the screen as shown in Figure below:
