@@ -1,4 +1,4 @@
-Step by Step description of how to estimate the direct and indirect loss using the Go-Consequence language for flooding events using the National Structure Inventory Dataset. 
+Step by Step description of how to estimate the direct and indirect loss using the go-consequences for flooding events using the National Structure Inventory. 
 
 Step 1: Download and Install Docker Desktop
 * Using the link, download and install the docker desktop on your computer
