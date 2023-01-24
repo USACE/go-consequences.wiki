@@ -34,7 +34,13 @@ Step 6: Install the Remote Development extension
  
 Step 7: Open a remote window
 * Open a remote window using the "greater and lesser" arrow on the bottom left of the screen as shown in Figure below:
+
+![Launching the remote environment](https://github.com/USACE/go-consequences/blob/wikiimages/images/step7.png)
+
 * A dialog box opens, and click the "open folder in a container" option
+
+![Opening Folder in Container](https://github.com/USACE/go-consequences/blob/wikiimages/images/step7a.png)
+
 * Navigate to the directory where the go-consequence master file is unzipped from Step 3. 
 * There will be a prompt to install the Go language support and all tools. Install the tools
 * You will see the directory opened on the explorer panel in VS code application.
@@ -46,10 +52,15 @@ Step 8: Setting up the script for estimating Direct Loss
 * Go to the compute subdirectory and open the simulation_test.go file from the explorer panel. 
 * Change line 38 to represent your depth grid file relative path
 * The path should be the remote container path (NOT your computer desktop path)
+
+![Defining a path to a depth grid](https://github.com/USACE/go-consequences/blob/wikiimages/images/step8.png)
  
 Step 9: Running the code and output results
 * Run the script using the Run button
 * The following dialog will be shown in the terminal if the program runs correctly.
+
+![Successful compute image](https://github.com/USACE/go-consequences/blob/wikiimages/images/step9.png)
+
 * The NSI dataset is extracted from the cloud (There is no need to download NSI dataset)
 * The output is saved as a geo package (gpkg) file in the data folder with an extension ".gpkg."
 
