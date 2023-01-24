@@ -12,7 +12,9 @@ Step 3: Download the Go-Consequence code from GitHub
 * Download the zip file of the go-consequences repository from GitHub from this link. 
 [Go-Consequence Package](https://github.com/USACE/go-consequences)
 * Save in the directory and unzip
+
 ![downloading source code](https://github.com/USACE/go-consequences/blob/wikiimages/images/step3.png)
+
 Step 4: Open Docker Desktop
 * Open the Docker Desktop application
 Note: You don't need to do anything else with docker. Vscode uses docker to host the container that is defined in go consequences. So it is a dependency; we are leveraging docker in vs code. Docker needs to be running, which it is now. 
