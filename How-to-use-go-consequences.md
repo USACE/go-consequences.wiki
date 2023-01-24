@@ -20,7 +20,7 @@ Note: You don't need to do anything else with docker. Vscode uses docker to host
 Step 5: Open Visual Studio Code and Install Essentials
 * Open Visual Studio Code application
 * Install GCC: Open a terminal in vs code, type this in the line 
-```apt install build-essential and Hit enter```
+```apt install build-essential``` and Hit enter
 
 *IMPORTANT NOTE:* All operations below are now in Visual Studio Code
 
