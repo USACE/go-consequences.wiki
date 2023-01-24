@@ -21,7 +21,7 @@ Step 5: Open Visual Studio Code and Install Essentials
 * Open Visual Studio Code application
 * Install GCC: Open a terminal in vs code, type this in the line apt install build-essential and Hit enter 
 
-IMPORTANT NOTE: All operations below are now in Visual Studio Code
+*IMPORTANT NOTE:* All operations below are now in Visual Studio Code
 
 Step 6: Install the Remote Development extension
 * Click the Extensions tab on the left of VS code and search for "Remote Development."
