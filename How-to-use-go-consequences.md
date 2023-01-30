@@ -19,20 +19,15 @@ Step 4: Open Docker Desktop
 * Open the Docker Desktop application
 Note: You don't need to do anything else with docker. Vscode uses docker to host the container that is defined in go consequences. So it is a dependency; we are leveraging docker in vs code. Docker needs to be running, which it is now. 
 
-Step 5: Open Visual Studio Code and Install Essentials
-* Open Visual Studio Code application
-* Install GCC: Open a terminal in vs code, type this in the line 
-```apt install build-essential``` and Hit enter
-
 *IMPORTANT NOTE:* All operations below are now in Visual Studio Code
 
-Step 6: Install the Remote Development extension
+Step 5: Install the Remote Development extension
 * Click the Extensions tab on the left of VS code and search for "Remote Development."
 * Install the package
 
 ![Remote Development Package Installation](https://github.com/USACE/go-consequences/blob/wikiimages/images/step6.png)
  
-Step 7: Open a remote window
+Step 6: Open a remote window
 * Open a remote window using the "greater and lesser" arrow on the bottom left of the screen as shown in Figure below:
 
 ![Launching the remote environment](https://github.com/USACE/go-consequences/blob/wikiimages/images/step7.png)
@@ -44,6 +39,11 @@ Step 7: Open a remote window
 * Navigate to the directory where the go-consequence master file is unzipped from Step 3. 
 * There will be a prompt to install the Go language support and all tools. Install the tools
 * You will see the directory opened on the explorer panel in VS code application.
+
+Step 7: Install Essentials in your dev container.
+* Open a terminal (ctrl + `) in vscode inside the container you are running vs code in.
+* Install GCC: type this in the line 
+```apt install build-essential``` and Hit enter
 
 Step 8: Setting up the script for estimating Direct Loss
 * Drop your grid in the sub-directory called data
