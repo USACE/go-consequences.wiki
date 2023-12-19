@@ -40,12 +40,7 @@ Step 6: Open a remote window
 * There will be a prompt to install the Go language support and all tools. Install the tools
 * You will see the directory opened on the explorer panel in VS code application.
 
-Step 7: Install Essentials in your dev container.
-* Open a terminal (ctrl + `) in vscode inside the container you are running vs code in.
-* Install GCC: type this in the line 
-```apt install build-essential``` and Hit enter
-
-Step 8: Setting up the script for estimating Direct Loss
+Step 8: Running a simple test to verify the setup is correct
 * Drop your grid in the sub-directory called data
 * The grid is the resultant depth raster from the HEC-RAS analysis
 * Depth raster should be projected to WGS 84 or EPSG 4326. A state plane projection will not work since National Structure Inventory (NSI) data is in EPSG 4326.
