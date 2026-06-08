@@ -13,7 +13,7 @@ Step 3: Download the Go-Consequence code from GitHub
 [Go-Consequence Package](https://github.com/USACE/go-consequences)
 * Save in the directory and unzip
 
-![downloading source code](https://github.com/USACE/go-consequences/blob/images/step3.png)
+![downloading source code](https://github.com/USACE/go-consequences/blob/main/images/step3.png)
 
 Step 4: Open Docker Desktop
 * Open the Docker Desktop application
@@ -25,7 +25,7 @@ Step 5: Install the Remote Development extension
 * Click the Extensions tab on the left of VS code and search for "Remote Development."
 * Install the package
 
-![Remote Development Package Installation](https://github.com/USACE/go-consequences/blob/wikiimages/images/step6.png)
+![Remote Development Package Installation](https://github.com/USACE/go-consequences/blob/main/images/step6.png)
  
 Step 6: Open a remote window
 * Open a remote window using the "greater and lesser" arrow on the bottom left of the screen as shown in Figure below:
@@ -34,7 +34,7 @@ Step 6: Open a remote window
 
 * A dialog box opens, and click the "open folder in a container" option
 
-![Opening Folder in Container](https://github.com/USACE/go-consequences/blob/wikiimages/images/step7a.png)
+![Opening Folder in Container](https://github.com/USACE/go-consequences/blob/main/images/step7a.png)
 
 * Navigate to the directory where the go-consequence master file is unzipped from Step 3. 
 * There will be a prompt to install the Go language support and all tools. Install the tools
@@ -48,13 +48,13 @@ Step 8: Running a simple test to verify the setup is correct
 * Change line 38 to represent your depth grid file relative path
 * The path should be the remote container path (NOT your computer desktop path)
 
-![Defining a path to a depth grid](https://github.com/USACE/go-consequences/blob/wikiimages/images/step8.png)
+![Defining a path to a depth grid](https://github.com/USACE/go-consequences/blob/main/images/step8.png)
  
 Step 9: Running the code and output results
 * Run the script using the Run button
 * The following dialog will be shown in the terminal if the program runs correctly.
 
-![Successful compute image](https://github.com/USACE/go-consequences/blob/wikiimages/images/step9.png)
+![Successful compute image](https://github.com/USACE/go-consequences/blob/main/images/step9.png)
 
 * The NSI dataset is extracted from the cloud (There is no need to download NSI dataset)
 * The output is saved as a geo package (gpkg) file in the data folder with an extension ".gpkg."
