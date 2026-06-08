@@ -30,7 +30,7 @@ Step 5: Install the Remote Development extension
 Step 6: Open a remote window
 * Open a remote window using the "greater and lesser" arrow on the bottom left of the screen as shown in Figure below:
 
-![Launching the remote environment](https://github.com/USACE/go-consequences/blob/wikiimages/images/step7.png)
+![Launching the remote environment](https://github.com/USACE/go-consequences/blob/main/images/step7.png)
 
 * A dialog box opens, and click the "open folder in a container" option
 
