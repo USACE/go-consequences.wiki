@@ -34,7 +34,7 @@ Step 6: Open a remote window
 
 * A dialog box opens, and click the "open folder in a container" option
 
-![Opening Folder in Container](https://github.com/USACE/go-consequences/blob/main/images/step7a.png)
+![Opening Folder in Container](https://github.com/USACE/go-consequences/blob/main/images/step7b.png)
 
 * Navigate to the directory where the go-consequence master file is unzipped from Step 3. 
 * There will be a prompt to install the Go language support and all tools. Install the tools
