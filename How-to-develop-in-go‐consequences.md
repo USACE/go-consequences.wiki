@@ -13,7 +13,7 @@ Step 3: Download the Go-Consequence code from GitHub
 [Go-Consequence Package](https://github.com/USACE/go-consequences)
 * Save in the directory and unzip
 
-![downloading source code](https://github.com/USACE/go-consequences/blob/wikiimages/images/step3.png)
+![downloading source code](https://github.com/USACE/go-consequences/blob/images/step3.png)
 
 Step 4: Open Docker Desktop
 * Open the Docker Desktop application
